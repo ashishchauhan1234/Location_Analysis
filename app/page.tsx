@@ -36,7 +36,7 @@ export default async function Home() {
                     <th>pin code</th>
                     <th>latitude</th>
                     <th>longitude</th>
-                    <th>primary_category</th>
+                    <th>primary category</th>
                     <th>phone</th>
                     <th>website</th>
                     <th>average_rating</th>
