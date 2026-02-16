@@ -33,7 +33,7 @@ export default async function Home() {
                     <th>address</th>
                     <th>city</th>
                     <th>state</th>
-                    <th>pincode</th>
+                    <th>pin code</th>
                     <th>latitude</th>
                     <th>longitude</th>
                     <th>primary_category</th>
