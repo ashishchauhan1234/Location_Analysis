@@ -39,8 +39,8 @@ export default async function Home() {
                     <th>primary category</th>
                     <th>phone</th>
                     <th>website</th>
-                    <th>average_rating</th>
-                    <th>total_reviews</th>
+                    <th>average rating</th>
+                    <th>total reviews</th>
                     <th>is_verified</th>
                     <th>created_at</th>
                 </tr>
